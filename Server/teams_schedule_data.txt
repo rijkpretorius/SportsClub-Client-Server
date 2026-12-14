@@ -1,0 +1,7 @@
+Hockey,Monday,17:30,Main Astro
+Cricket,Wednesday,16:00,South Oval
+Tennis,Friday,15:45,Court 1
+Rugby,Tuesday,18:15,A-Field
+Netball,Thursday,09:30,Indoor Arena
+Swimming,Saturday,07:00,Olympic Pool
+Soccer,Sunday,25:00,North Pitch

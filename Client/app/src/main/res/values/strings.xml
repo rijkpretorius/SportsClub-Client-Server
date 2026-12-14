@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">SportsClubClient</string>
+    <string name="tv_server_ip">SERVER IP</string>
+    <string name="tv_member_name">MEMBER NAME</string>
+    <string name="btn_connect">Connect to club</string>
+    <string name="tv_join">Join a team!</string>
+    <string name="btn_disconnect">Disconnect</string>
+    <string name="tv_welcome_hockey">Welcome to the Hockey team!</string>
+    <string name="tv_welcome_cricket">Welcome to the Cricket team!</string>
+    <string name="tv_welcome_tennis">Welcome to the Tennis team!</string>
+    <string name="btn_leave">Leave Team</string>
+    <string name="tv_practice">Practice Schedule</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="btn_confirm">Confirm</string>
+    <string name="btn_cancel">Cancel</string>
+</resources>

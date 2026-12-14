@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="tv_select_location" type="id" />
+    <item name="tv_select_time" type="id" />
+    <item name="tv_select_day" type="id" />
+    <item name="tv_select_team" type="id" />
+</resources>
