@@ -30,13 +30,13 @@ Custom Binary Socket Protocol: Shared Serializable message hierarchy (SetMemberN
 Concurrency & Thread Safety:
 
 Server: Dedicated read/write threads per client backed by LinkedBlockingQueue, CopyOnWriteArrayList, ConcurrentHashMap, and ReentrantLock to prevent race conditions during roster updates.
-```
+
 Android Client: Off-main-thread socket I/O with a MessageReceiver callback interface bridging updates safely to the UI via runOnUiThread.
 
 Schedule Validation: Uses Java Regular Expressions (Pattern & Matcher) to validate 24-hour practice times (09:00–23:59) when parsing teams_schedule_data.txt.
 
 Android Architecture & Persistence: Dynamic Fragment transactions with back-stack navigation, RecyclerView with CardView items, SharedPreferences for connection settings, and internal file storage (my_teams.txt) for offline team persistence.
-
+```
 How to Run
 1. Start the Java Server
 Open the Server/ folder in IntelliJ IDEA.
